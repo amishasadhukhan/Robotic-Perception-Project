@@ -1,0 +1,119 @@
+{
+  "images": {
+    "frame_000319.png": {
+      "power_socket": [
+        1433,
+        646,
+        24,
+        28
+      ]
+    },
+    "frame_000333.png": {
+      "power_socket": [
+        1541,
+        741,
+        32,
+        31
+      ]
+    },
+    "frame_000353.png": {
+      "power_socket": [
+        1143,
+        1015,
+        52,
+        60
+      ]
+    },
+    "frame_000359.png": {
+      "power_socket": [
+        1803,
+        1001,
+        75,
+        54
+      ]
+    },
+    "frame_000365.png": {
+      "power_socket": [
+        1490,
+        1168,
+        75,
+        67
+      ]
+    },
+    "frame_000371.png": {},
+    "frame_000390.png": {},
+    "frame_000400.png": {
+      "power_socket": [
+        1307,
+        832,
+        143,
+        129
+      ]
+    },
+    "frame_000426.png": {
+      "power_socket": [
+        1525,
+        841,
+        48,
+        40
+      ]
+    },
+    "frame_000449.png": {
+      "power_socket": [
+        1618,
+        908,
+        52,
+        34
+      ]
+    },
+    "frame_000461.png": {
+      "power_socket": [
+        1847,
+        884,
+        50,
+        40
+      ]
+    },
+    "frame_000465.png": {
+      "power_socket": [
+        1463,
+        1046,
+        65,
+        44
+      ]
+    },
+    "frame_000468.png": {
+      "power_socket": [
+        1573,
+        1041,
+        64,
+        49
+      ]
+    },
+    "frame_000471.png": {
+      "power_socket": [
+        1215,
+        1041,
+        62,
+        45
+      ]
+    },
+    "frame_000496.png": {
+      "power_socket": [
+        1715,
+        1093,
+        50,
+        40
+      ]
+    },
+    "frame_000515.png": {},
+    "frame_000531.png": {
+      "power_socket": [
+        1070,
+        1164,
+        140,
+        87
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "images": {
+    "frame_000465.png": {
+      "ethernet_socket": [
+        1490,
+        563,
+        33,
+        33
+      ],
+      "power_socket": [
+        1462,
+        1042,
+        61,
+        51
+      ],
+      "hdmi_socket_left": [
+        1450,
+        445,
+        23,
+        53
+      ],
+      "usb_socket_top_right": [
+        1510,
+        296,
+        37,
+        51
+      ]
+    }
+  }
+}
